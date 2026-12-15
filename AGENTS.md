@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Menu content (dishes, drinks, prices) lives in `src/lib/menu.ts`; pages only render it. Why: the owner edits the menu without touching layout.
+- The active menu tab is the `carta` search param on `/`, not component state. Why: each tab is linkable.
+- Colors and fonts come from tokens in `src/styles.css`. Why: one place to restyle the brand.
