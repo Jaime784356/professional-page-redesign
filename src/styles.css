@@ -98,6 +98,8 @@
   --input: oklch(0.79 0.115 98 / 22%);
   --ring: oklch(0.79 0.115 98);
   --gradient-page: radial-gradient(120% 70% at 50% 0%, oklch(0.3 0.095 15) 0%, var(--background) 45%, var(--background-deep) 100%);
+  --gradient-hero: linear-gradient(to bottom, oklch(0.185 0.062 15 / 55%) 0%, oklch(0.185 0.062 15 / 35%) 55%, var(--background-deep) 100%);
+  --gradient-banner: linear-gradient(to right, oklch(0.185 0.062 15 / 92%) 0%, oklch(0.185 0.062 15 / 60%) 45%, transparent 80%);
   --shadow-card: 0 30px 60px -30px oklch(0.1 0.04 15 / 80%);
   --pattern-festive: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cg fill='%23d6c36a' fill-opacity='.07'%3E%3Cpath d='M40 30l1.5 6.5L48 38l-6.5 1.5L40 46l-1.5-6.5L32 38l6.5-1.5z'/%3E%3Cpath d='M160 120l2 9 9 2-9 2-2 9-2-9-9-2 9-2z'/%3E%3Ccircle cx='110' cy='60' r='1.4'/%3E%3Ccircle cx='70' cy='170' r='1.4'/%3E%3Ccircle cx='190' cy='200' r='1.2'/%3E%3C/g%3E%3C/svg%3E");
 }
@@ -114,7 +116,6 @@
   body {
     background-color: var(--color-background);
     background-image: var(--pattern-festive), var(--gradient-page);
-    background-attachment: scroll, fixed;
     color: var(--color-foreground);
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
